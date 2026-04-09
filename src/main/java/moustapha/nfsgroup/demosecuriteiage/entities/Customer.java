@@ -13,7 +13,9 @@ public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    private String name;
     private String email;
+    private String mobileNumber;
     private String pwd;
     @Column(name = "role")
     private String role;
